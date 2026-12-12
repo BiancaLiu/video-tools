@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的影片工具箱</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --text:#1d2330; --muted:#5d6675; --line:#e3e6eb; --accent:#2f6fde; --accent2:#e8f0fd; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14171c; --card:#1d2129; --text:#e8ebf0; --muted:#9aa3b2; --line:#2d333d; --accent:#6ea0ff; --accent2:#22304a; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", "Microsoft JhengHei", "PingFang TC", sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  header { max-width:960px; margin:0 auto; padding:40px 20px 8px; }
+  h1 { margin:0 0 6px; font-size:28px; }
+  header p { margin:0; color:var(--muted); }
+  main { max-width:960px; margin:0 auto; padding:20px; display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; display:flex; flex-direction:column; gap:10px; }
+  .icon { font-size:32px; line-height:1; }
+  .card h2 { margin:0; font-size:19px; }
+  .tag { display:inline-block; font-size:12px; padding:2px 8px; border-radius:999px; background:var(--accent2); color:var(--accent); margin-left:6px; vertical-align:middle; font-weight:500; }
+  .card p { margin:0; color:var(--muted); font-size:15px; flex:1; }
+  .btns { display:flex; flex-wrap:wrap; gap:8px; }
+  a.btn { display:inline-block; text-decoration:none; padding:9px 16px; border-radius:10px; background:var(--accent); color:#fff; font-weight:600; font-size:15px; }
+  a.btn.ghost { background:transparent; color:var(--accent); border:1px solid var(--line); font-weight:500; }
+  a.btn:hover { filter:brightness(1.08); }
+  .note { font-size:13px; color:var(--muted); }
+  footer { max-width:960px; margin:0 auto; padding:8px 20px 40px; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🎬 我的影片工具箱</h1>
+  <p>錄影、逐字稿、剪輯、字幕、壓縮，全部從這一頁打開。建議把這頁加入書籤。</p>
+</header>
+<main>
+  <section class="card">
+    <div class="icon">🖥️</div>
+    <h2>螢幕錄影＋逐字稿<span class="tag">網頁版</span></h2>
+    <p>上線上課程時錄下螢幕和聲音，同時把語音轉成逐字稿。電腦、手機都能用，逐字稿只存在自己的瀏覽器。</p>
+    <div class="btns"><a class="btn" href="https://biancaliu.github.io/lecture-transcriber/" target="_blank" rel="noopener">打開</a></div>
+  </section>
+  <section class="card">
+    <div class="icon">✂️</div>
+    <h2>影片剪輯<span class="tag">網頁版</span></h2>
+    <p>一次標記多個片段，各自輸出成 MP4。影片不會上傳，全部在自己的電腦上處理。</p>
+    <div class="btns"><a class="btn" href="https://biancaliu.github.io/video-cutter/" target="_blank" rel="noopener">打開</a></div>
+  </section>
+  <section class="card">
+    <div class="icon">💬</div>
+    <h2>影片轉字幕<span class="tag">網頁版</span></h2>
+    <p>在剪輯工具裡按「自動產生字幕」，可產生中文、英文字幕，修改後匯出 SRT 或燒進影片。第一次會下載語音模型。</p>
+    <div class="btns"><a class="btn" href="https://biancaliu.github.io/video-cutter/" target="_blank" rel="noopener">打開</a></div>
+  </section>
+  <section class="card">
+    <div class="icon">🗜️</div>
+    <h2>MP4 壓縮<span class="tag">Windows</span></h2>
+    <p>拖曳影片進視窗、按開始，就在原影片旁邊產生小一半左右的「_壓縮.mp4」，畫質肉眼看不出差別。</p>
+    <div class="btns"><a class="btn" href="downloads/mp4-compressor.zip" download="MP4壓縮工具.zip">下載</a></div>
+    <div class="note">下載後先整個解壓縮，再雙擊「啟動 MP4 壓縮工具.bat」。出現「Windows 已保護您的電腦」時，按「其他資訊」→「仍要執行」。第一次會問要不要下載 FFmpeg（約 160 MB），按「是」。</div>
+  </section>
+</main>
+<footer>這些工具都在自己的電腦或瀏覽器裡處理影片，不會上傳到這個網站。</footer>
+</body>
+</html>
